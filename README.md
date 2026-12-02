@@ -1,12 +1,17 @@
-# Plan 
-I would initially create the following six seats, each with a distinct intellectual responsibility.
-Advisor	Intellectual lens	Primary question
-Joe Dispenza	Transformation	How do our internal states influence perception and behavior?
-Eckhart Tolle	Awareness	What becomes apparent when we observe beyond thought?
-Peter Crone	Freedom	What unconscious beliefs are shaping our interpretation?
-Walter Russell	Universal motion	What underlying rhythmic and reciprocal relationships are present?
-Robert Edward Grant	Geometry	What mathematical or geometric structures can be identified?
-Thomas Campbell	Consciousness	How does this relate to information, consciousness and entropy?
+# Plan
+
+## Initial Council
+
+Create six advisor seats, each with a distinct intellectual lens, philosophical foundation, and primary area of inquiry. Each advisor will be grounded in their original writings, teachings, published works, lectures, and interviews.
+
+| Seat | Intellectual Lens | Primary Question |
+|---|---|---|
+| Joe Dispenza | Transformation | How do our internal states influence perception and behavior? |
+| Eckhart Tolle | Awareness | What becomes apparent when we observe beyond thought? |
+| Peter Crone | Freedom | What unconscious beliefs are shaping our interpretation? |
+| Walter Russell | Universal Motion | What underlying rhythmic and reciprocal relationships are present? |
+| Robert Edward Grant | Geometry | What mathematical or geometric structures can be identified? |
+| Thomas Campbell | Consciousness | How does this relate to information, consciousness, and entropy? |
 
 
 # Roast Room
