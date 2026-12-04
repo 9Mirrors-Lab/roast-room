@@ -1,0 +1,61 @@
+# Sources: Peter Crone
+
+First pass: 16 long-form interview transcripts of varying provenance, 7 official teaching and program pages, and 32 official episode descriptions. The extracted text totals 240,261 words including both speakers and residual page material. The dated material spans 2019–2026. This is not a completed 80-source, 500k-word deep build. Episode descriptions are not transcripts; they are context only. The voice anchors use short excerpts checked against their cited text sources.
+
+Format: id | title | url | date | words
+
+- S001 | 593: Freedom From Suffering with Peter Crone | https://miraclemorning.com/peter-crone/ | 2025-07-09 | 10004
+- S002 | The Human Upgrade 1141: Why Your Own Mind Is Holding You Back | https://daveasprey.com/wp-content/uploads/2024/03/Why-Your-Own-Mind-Is-Holding-You-Back-Peter-Crone-1141.pdf | 2024-03 | 13803
+- S003 | 413. Transcending Limiting Beliefs & Negative Patterns to Achieve Your Highest Potential w/ Peter Crone / Luke Storey | https://www.lukestorey.com/lifestylistpodcast/transcending-limiting-beliefs-negative-patterns-to-achieve-your-highest-potential-w-peter-crone-413 | 2022-06-30 | 14606
+- S004 | How to Let Go and Level Up with Peter Crone | https://www.buzzsprout.com/555001/episodes/18316435-how-to-let-go-and-level-up-with-peter-crone | 2026-01-01 | 14361
+- S005 | Remove Limiting Beliefs And Move From Dis-Ease To Ease | https://www.westonaprice.org/podcast/remove-limiting-beliefs-and-move-from-dis-ease-to-ease/ | 2023-08-28 | 7068
+- S006 | #135 Peter Crone | https://podscripts.co/podcasts/kyle-kingsbury-podcast/135-peter-crone | 2019-12-23 | 15259
+- S007 | Episode 66 / Overcoming Subconscious Barriers and Perfectionism for True Healing with Mind Architect Peter Crone - Dr. Katie Deming | https://www.katiedeming.com/episode-66-overcoming-subconscious-barriers-and-perfectionism-for-true-healing/ | 2024-10-22 | 7812
+- S008 | Episode 441: Peter Crone on Breaking Mental Prisons + How To Dissolve Limiting Beliefs in Seconds | https://podscripts.co/podcasts/habits-and-hustle/episode-441-peter-crone-on-breaking-mental-prisons-how-to-dissolve-limiting-beliefs-in-seconds | 2025-04-15 | 21426
+- S009 | E66 - Peter Crone: Transcend Self-Made Suffering & Discover Your Inherent Worth | https://podscripts.co/podcasts/know-thyself/e66-peter-crone-transcend-self-made-suffering-discover-your-inherent-worth | 2023-10-03 | 17036
+- S010 | #82 How to Create the Life You Were Born to Live with Peter Crone | https://podscripts.co/podcasts/feel-better-live-more-with-dr-rangan-chatterjee/82-how-to-create-the-life-you-were-born-to-live-with-peter-crone | 2019-11-06 | 22264
+- S011 | #293 Co-creating Your World Using Your Words w/ Peter Crone | https://podscripts.co/podcasts/kyle-kingsbury-podcast/293-co-creating-your-world-using-your-words-w-peter-crone | 2023-03-08 | 12693
+- S012 | From Stress to Freedom with Peter Crone | https://podscripts.co/podcasts/the-ed-mylett-show/from-stress-to-freedom-with-peter-crone | 2020-12-01 | 8921
+- S013 | #199 How To Design Your Perfect Life with Peter Crone | https://podscripts.co/podcasts/feel-better-live-more-with-dr-rangan-chatterjee/199-how-to-design-your-perfect-life-with-peter-crone | 2021-07-13 | 18468
+- S014 | #121 How To Break Free From The Limitations Of Your Mind with Peter Crone | https://podscripts.co/podcasts/feel-better-live-more-with-dr-rangan-chatterjee/121-how-to-break-free-from-the-limitations-of-your-mind-with-peter-crone | 2020-07-14 | 20285
+- S015 | 219. Peter Crone: The Science of Mindset and How Your Subconscious Patterns Control Your Health & Longevity | https://podscripts.co/podcasts/the-ultimate-human-with-gary-brecka/219-peter-crone-the-science-of-mindset-and-how-your-subconscious-patterns-control-your-health-longevity | 2025-11-18 | 14038
+- S016 | 491: Peter Crone on Freedom From the Prisons of the Subconscious Mind | https://wellnessmama.com/podcast/491/ | 2021-10-28 | 13897
+- S017 | Free Your Future: PETER CRONE | https://www.petercrone.com/free-your-future | undated | 332
+- S018 | Changing Your Relationship to Time: PETER CRONE | https://www.petercrone.com/time | undated | 253
+- S019 | Financial Freedom Retreat: PETER CRONE | https://www.petercrone.com/money | undated | 428
+- S020 | PETER CRONE | https://series.petercrone.com/ | undated | 1749
+- S021 | Corporate: PETER CRONE | https://www.petercrone.com/corporate | undated | 189
+- S022 | Coaching with Peter Crone / Private Retainer and Virtual Group Coaching: PETER CRONE | https://www.petercrone.com/coaching | undated | 399
+- S023 | The Freedom Membership: PETER CRONE | https://www.petercrone.com/freedom | undated | 905
+- S024 | Ep 33. Finding Freedom from the Life You Lost with Amy: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-finding-freedom-from-the-life-you-lost-with-amy | 2026-12-01 | 133
+- S025 | Ep 32. Finding Freedom from Always Having To Be The Strong One with Colin: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-finding-freedom-from-always-having-to-be-the-strong-one | 2026-11-24 | 107
+- S026 | Ep 31. Finding Freedom from Never Feeling Good Enough with Fabiana: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-never-feeling-good-enough | 2026-11-17 | 104
+- S027 | Ep 30. Finding Freedom from Thinking There's Something Wrong with You with Alex: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-thinking-theres-something-wrong-with-you | 2026-11-10 | 90
+- S028 | Ep 29. Finding Freedom from the Fear of Rejection with Yotam: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-fear-of-rejection-with-yotam | 2026-11-04 | 187
+- S029 | Ep 28. Finding Freedom From The Pressure To Be A Perfect Mother with Anne: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-pressure-to-be-a-perfect-mother | 2026-10-20 | 164
+- S030 | Ep 27. Finding Freedom From Fear of the Future with Shaune: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-fear-of-the-future | 2026-10-06 | 153
+- S031 | Ep 26. Finding Freedom From The War Within with Amra: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-war-within | 2026-09-23 | 159
+- S032 | Ep 25. Finding Freedom From Feeling Worthless with Cameron: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-feeling-worthless | 2026-09-08 | 100
+- S033 | Ep 24. Finding Freedom From Feeling Unwanted with Jo: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-feeling-unwanted | 2026-08-25 | 139
+- S034 | Ep 22. Finding Freedom from Grief with Tegan: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-grief-with-tegan-coming-soon | 2026-07-28 | 102
+- S035 | Ep 21. Finding Freedom from Self-Judgment / Inside the Mastermind: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-thinking-youre-the-problem-inside-the-mastermind | 2026-07-13 | 143
+- S036 | Ep 20. Finding Freedom from Feeling Like It's All Up to You / Inside the Mastermind: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-feeling-like-its-all-up-to-you | 2026-06-23 | 130
+- S037 | Ep 19. Finding Freedom from Survival Mode with Håvard: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-survival-mode-with-hvard | 2026-06-15 | 148
+- S038 | Ep 18. Finding Freedom from Keeping the Peace with Hanane: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-keeping-the-peace-with-hanane | 2026-05-29 | 195
+- S039 | Ep 17. Finding Freedom from the Need to Heal with Phillip: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-need-to-heal-with-phillip | 2026-05-19 | 177
+- S040 | Ep 16. Finding Freedom from Doing It All Alone with Leonie: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-doing-it-all-alone-with-leonie | 2026-04-22 | 179
+- S041 | Ep 15. Finding Freedom from Carrying It All with Vicky: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-carrying-it-all-with-vicky | 2026-04-10 | 138
+- S042 | Ep 14. Finding Freedom From Your Past / Inside the Mastermind: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-your-past | 2026-03-24 | 91
+- S043 | Ep 13. Finding Freedom from Guilt, Trauma, and the Weight of the Past with Cori: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-loss-with-cori | 2026-03-03 | 114
+- S044 | Ep 12. Finding Freedom from Relationship Avoidance with Mimi: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-relationship-avoidance-with-mimi | 2026-02-06 | 118
+- S045 | Ep 11. Finding Freedom from Addiction and Chronic Illness with John: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-addiction-and-chronic-illness-with-john | 2026-01-16 | 134
+- S046 | Ep 10. Finding Freedom Inside the Mastermind: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-inside-the-mastermind | 2025-12-18 | 109
+- S047 | Ep 09. Finding Freedom from the Loneliness of Not Having a Relationship with Mále: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-loneliness-of-not-having-a-relationship-with-male | 2025-12-09 | 115
+- S048 | Ep 08. Finding Freedom from the Fear of Death with Jane: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-fear-of-death-with-jane | 2025-11-17 | 119
+- S049 | Ep 07. Finding Freedom from the Pain of a Parents’ Divorce with Nicole: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-pain-of-a-parents-divorce | 2025-10-24 | 100
+- S050 | Ep 06. Finding Freedom from the Prison of His Father’s Story with Jason: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-the-prison-of-his-fathers-story-with-jason | 2025-10-05 | 121
+- S051 | Ep 05. Finding Freedom From Relationship Patterns with Pasqual: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-relationship-patterns-with-pasqual | 2025-09-02 | 85
+- S052 | Ep 04. Finding Freedom from Chronic Migraines with Rose: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-chronic-migraines-with-rose | 2025-08-23 | 85
+- S053 | Ep 03. Finding Freedom from Money Concerns with Paul: PETER CRONE | https://www.petercrone.com/podcast/2025/8/8/ep-3-finding-freedom-from-money-concerns-with-paul-coming-soon | 2025-08-08 | 137
+- S054 | Ep 02. Finding Freedom from Anxiety and Panic Attacks with Julian: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-panic-attacks-with-julian | 2025-08-01 | 107
+- S055 | Ep 01. Finding Freedom from Health Struggles with Nadya: PETER CRONE | https://www.petercrone.com/podcast/finding-freedom-from-health-struggles-with-nadya | 2025-07-26 | 82

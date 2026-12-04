@@ -18,7 +18,7 @@ Create six advisor seats, each with a distinct intellectual lens, philosophical 
 
 ![The Roast Room](docs/room.jpg)
 
-Bring a hard business decision and a council of AI advisors argues it out, then hands you a scored verdict and a one-click PDF. Twelve advisors ship with it, each built from that person's public work: their letters, essays, talks, and videos. For each question, the Chair recommends who should sit on the council and you confirm. The council runs in Claude Code, and a small local web app shows them around a table talking it through. Want someone else at the table? Type `/newroaster` and a name, and Claude builds that advisor the same way.
+Bring a hard business decision and a council of AI advisors argues it out, then hands you a scored verdict and a one-click PDF. Thirteen advisors ship with it, each built from that person's public work: their letters, essays, talks, and videos. For each question, the Chair recommends who should sit on the council and you confirm. The council runs in Claude Code, and a small local web app shows them around a table talking it through. Want someone else at the table? Type `/newroaster` and a name, and Claude builds that advisor the same way.
 
 | Seat | Pillar | The question they own |
 |---|---|---|
@@ -30,7 +30,7 @@ Bring a hard business decision and a council of AI advisors argues it out, then 
 | Gino Wickman | Operations and scaling | Can the business run this without you holding it together? |
 | Warren Buffett | Money and capital | What does it do to cash, risk, and long-term value? |
 
-Those seven are the **default board**. Five more advisors are on call, and the Chair brings them in when your question is in their lane:
+Those seven are the **default board**. Six more advisors are on call, and the Chair brings them in when your question is in their lane:
 
 | Seat | Pillar | The question they own |
 |---|---|---|
@@ -39,6 +39,20 @@ Those seven are the **default board**. Five more advisors are on call, and the C
 | Leila Hormozi | Leadership and scaling teams | Can your team and your leadership carry this, and who has to change? |
 | Sara Blakely | Consumer product and brand from zero | Will customers love it enough to sell it for you, without outside money? |
 | Elon Musk | First principles and execution speed | What is the real constraint here, and can we cut steps and build it faster? |
+| Peter Crone | Freedom | What unconscious beliefs are shaping our interpretation? |
+
+## Peter Crone: current status and deep build
+
+**First pass is ready. The `--deep` research is not complete.** Crone is the on-call **Freedom** seat; the default board is unchanged. The seat includes the advisor prompt, the eight-file brain, roster integration, and four portrait frames. The quote checker verified eight excerpts, and the local room served the seat and all four frames. A live Claude Code consult is still pending.
+
+The [source manifest](.claude/skills/roast-room/brains/peter-crone/sources.md) records 16 long-form transcripts, 7 official teaching pages, and 32 episode descriptions. The first pass extracted about 240,000 words, including both speakers and some page text. Episode descriptions are context, not transcripts. The [research queue](docs/peter-crone-research.md) lists candidates, not sources already processed. YouTube rate-limited caption downloads during the first pass.
+
+### What needs to happen for `--deep`
+
+1. **Build on the existing seat.** Start with the manifest and queue. Restore or re-fetch the original source material into the Git-ignored `build/peter-crone/` folder and reconstruct its local manifest before importing new sources. Preserve the published source IDs; don't create a second seat.
+2. **Collect and clean the corpus.** Prioritize full official conversations and independent long-form interviews. Use published transcripts or English captions first, then locally transcribe publicly available podcast audio where needed. Verify speakers, dates, and transcript completeness. Remove ads and page clutter, and count an episode only once across clips, reissues, and audio/video versions.
+3. **Meet both depth targets:** at least **80 distinct usable sources** and **500,000 words** of usable source text. Don't count unprocessed links or episode descriptions toward that target. Refresh the brain and source manifest from the expanded corpus using the [newroaster workflow](.claude/skills/newroaster/SKILL.md).
+4. **Verify before calling it deep.** Check new quotes against their sources and re-run the repo's quote checker. Open a fresh Claude Code session and try `/roast-room ask crone` with a real decision. Test pricing, delegation, and an uncertain launch. The seat should separate facts from interpretation, suggest a practical next step, and respect real constraints.
 
 ## What you need
 
