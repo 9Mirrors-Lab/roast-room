@@ -2,7 +2,7 @@
 
 ## Initial Council
 
-Create six advisor seats, each with a distinct intellectual lens, philosophical foundation, and primary area of inquiry. Each advisor will be grounded in their original writings, teachings, published works, lectures, and interviews.
+Create seven advisor seats, each with a distinct intellectual lens, philosophical foundation, and primary area of inquiry. Each advisor will be grounded in their original writings, teachings, published works, lectures, and interviews.
 
 | Seat | Intellectual Lens | Primary Question |
 |---|---|---|
@@ -12,6 +12,7 @@ Create six advisor seats, each with a distinct intellectual lens, philosophical 
 | Walter Russell | Universal Motion | What underlying rhythmic and reciprocal relationships are present? |
 | Robert Edward Grant | Geometry | What mathematical or geometric structures can be identified? |
 | Thomas Campbell | Consciousness | How does this relate to information, consciousness, and entropy? |
+| David Bayer | Mindset and business growth | What would we do differently if we questioned what we believe is possible? |
 
 
 # Roast Room
@@ -41,18 +42,13 @@ Those seven are the **default board**. Six more advisors are on call, and the Ch
 | Elon Musk | First principles and execution speed | What is the real constraint here, and can we cut steps and build it faster? |
 | Peter Crone | Freedom | What unconscious beliefs are shaping our interpretation? |
 
-## Peter Crone: current status and deep build
+## Peter Crone: deep research
 
-**First pass is ready. The `--deep` research is not complete.** Crone is the on-call **Freedom** seat; the default board is unchanged. The seat includes the advisor prompt, the eight-file brain, roster integration, and four portrait frames. The quote checker verified eight excerpts, and the local room served the seat and all four frames. A live Claude Code consult is still pending.
+Crone is the on-call **Freedom** seat. The default board is unchanged. The [source manifest](.claude/skills/roast-room/brains/peter-crone/sources.md) now indexes **81 distinct long-form sources**: 16 original interview transcripts, 29 individual Finding Freedom conversations, and 36 guest episodes. The later review passes alone yielded **775,276 words after known trims**, including both speakers. Neither episode descriptions nor clips from held compilations count toward the thresholds.
 
-The [source manifest](.claude/skills/roast-room/brains/peter-crone/sources.md) records 16 long-form transcripts, 7 official teaching pages, and 32 episode descriptions. The first pass extracted about 240,000 words, including both speakers and some page text. Episode descriptions are context, not transcripts. The [research queue](docs/peter-crone-research.md) lists candidates, not sources already processed. YouTube rate-limited caption downloads during the first pass.
+The expanded advisor separates a real constraint from the meaning a founder assigns to it. Use it to distinguish pricing evidence from approval, deciding what to delegate from being understaffed, or unknown launch results from actual cash exposure. See [research and verification notes](docs/peter-crone-research.md#deep-research-handoff--december-5-2026) for exclusions and the count method.
 
-### What needs to happen for `--deep`
-
-1. **Build on the existing seat.** Start with the manifest and queue. Restore or re-fetch the original source material into the Git-ignored `build/peter-crone/` folder and reconstruct its local manifest before importing new sources. Preserve the published source IDs; don't create a second seat.
-2. **Collect and clean the corpus.** Prioritize full official conversations and independent long-form interviews. Use published transcripts or English captions first, then locally transcribe publicly available podcast audio where needed. Verify speakers, dates, and transcript completeness. Remove ads and page clutter, and count an episode only once across clips, reissues, and audio/video versions.
-3. **Meet both depth targets:** at least **80 distinct usable sources** and **500,000 words** of usable source text. Don't count unprocessed links or episode descriptions toward that target. Refresh the brain and source manifest from the expanded corpus using the [newroaster workflow](.claude/skills/newroaster/SKILL.md).
-4. **Verify before calling it deep.** Check new quotes against their sources and re-run the repo's quote checker. Open a fresh Claude Code session and try `/roast-room ask crone` with a real decision. Test pricing, delegation, and an uncertain launch. The seat should separate facts from interpretation, suggest a practical next step, and respect real constraints.
+Try `/roast-room ask crone` with a specific decision. The original eight short excerpts pass the quote checker. The new machine transcripts are for paraphrase only unless a proposed quote and its speaker are checked against the original audio. Raw sources and the local audit stay in Git-ignored `build/peter-crone/`.
 
 ## What you need
 

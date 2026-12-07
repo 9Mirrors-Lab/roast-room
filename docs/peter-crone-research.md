@@ -1,6 +1,6 @@
 # Peter Crone: research queue
 
-The first-pass brain is usable. The full `--deep` corpus is not complete. The [source manifest](../.claude/skills/roast-room/brains/peter-crone/sources.md) is the list of material consulted. This page is a queue, not another source count.
+The expanded corpus meets the `--deep` research thresholds. Earlier checkpoints below record progress at the time of each pass. The [source manifest](../.claude/skills/roast-room/brains/peter-crone/sources.md) is the list of material consulted. This page is a queue, not another source count.
 
 The queue has 35 official full conversations or long uploads, 30 guest episode links, and 37 supplemental channel uploads at least 10 minutes long. These are candidate links, not a claim of that many independent transcripts. A cut from a full conversation is not a second source. Avoid counting reissues or video and audio editions twice. Prioritize recent founder discussions and independent older long interviews before shorter uploads.
 
@@ -12,6 +12,57 @@ The queue has 35 official full conversations or long uploads, 30 guest episode l
 4. Spot-check a pricing debate, a delegation decision with real capacity limits, and an uncertain launch. A useful answer separates evidence from interpretation, proposes a practical next move, and concedes when another seat owns a real-world constraint.
 
 The portrait uses a [public headshot from Crone's site](https://images.squarespace-cdn.com/content/v1/5939ec248419c20ce67b3336/1604452179980-UJ14V3NTTWAYTHQMJDIZ/Peter_Crone_headshot_bw.jpg) as a likeness reference, and the existing Roast Room style reference. Only generated, aligned frames are shipped.
+
+## Local acquisition checkpoint | December 4, 2026
+
+- The original 55 source files are back in the ignored `build/peter-crone/` directory. The existing quote check still passes: 8 verified, none missing.
+- The [official Finding Freedom archive](https://freedom.petercrone.com/podcasts/finding-freedom-with-peter-crone) and its [publisher feed](https://app.kajabi.com/podcasts/2147994095/feed) give us a public audio route independent of YouTube captions. The feed matched all 32 existing description records (S024–S055) by episode number. Verify title and guest before promotion. The trailer and the Vasant Lad guest episode are not in this batch.
+- 39 guest episode listings resolved to audio candidates by matching the exact Apple Podcasts episode ID to its listed media enclosure. Listings and unreviewed machine transcripts do not count toward `--deep`. Check for syndicated duplicates and reissues before counting.
+- The Mac mini started a three-episode Whisper pilot. The first three address over-responsibility, doing it alone, and people-pleasing. If their transcripts pass basic duration and word checks, the queue continues with founder-relevant guest interviews first. Local queue metadata, candidate transcripts with timestamps, and logs are in `build/peter-crone/deep/`.
+- Before promoting a transcript: check speaker and coverage, trim ads and introductions, and link it to its existing description ID where applicable. A machine transcript is not a verified quote source until the wording and speaker are checked against the audio.
+
+### First transcript review | December 4, 2026 (evening Central)
+
+The pilot finished and the local batch continued. Six episodes were checked against publisher episode metadata and audio duration, sampled near the beginning, middle, and end of the timestamped transcripts, and trimmed at the opening and closing where identified. The resulting **85,603 words** are in the ignored local corpus as S056–S061 for paraphrase and research, not as verified quotes. This is not a final ad-stripped word count. The original eight quote checks still pass.
+
+- S056–S058 expand S036, S040, and S038 from episode notes into transcript-backed research. Each pair is one episode. These conversations distinguish doing your part from treating the entire outcome, or someone else's reaction, as your responsibility.
+- S059, the [Conscious 500 interview](https://podcasts.apple.com/us/podcast/peter-crone-on-how-to-free-your-mind-in-business-conscious/id1809791837?i=1000766789921), brings the lens directly to founders: examine behavior driven by fear, its effects on other people, and whether the organization is being honest.
+- S060 (ManTalks) and S061 (School of Greatness) add examples of uncertainty versus an assumed outcome, and of first asking what a habit protects rather than prescribing more willpower.
+- The remaining machine transcripts are staged for separate review. Two priority guest files did not ingest from their listed enclosures; use independent publisher-authorized editions or other distinct candidates rather than counting the failures.
+
+### Second transcript review | December 4, 2026 (late evening Central)
+
+- The Mac produced **67 candidate transcripts** (32 official, 35 guest; 908,354 raw words as of 10:25 p.m. CT). That total includes both speakers and untrimmed machine text. It is not the usable corpus count.
+- Promoted eight distinct Finding Freedom conversations, S062–S069, after checking the source crosswalk and media duration, sampling beginning/middle/end, and removing opening reels and four confirmed midrolls. Together with S056–S061, the local build now has **14 reviewed additions and 165,324 boundary-trimmed words**; the first six still need the same midroll pass. All additions are paraphrase-only, with no new verbatim voice anchors. The original eight quote checks still pass.
+- S062, S067, and S068 clarify three different kinds of burden: trying to earn belonging by being useful, assuming control of an irreversible outcome, and attempting to carry more real work than available capacity allows. For the advisor, distinguish the belief from the constraint. On delegation, identify the work that can actually move, its owner, and what support or review is needed instead of implying the handoff is purely a mindset issue.
+- An initial exact-text overlap screen covered the 67 new candidates and 16 earlier interview texts. No pair had more than 1.9% overlap of the shorter text's distinct eight-word sequences. This helps rule out obvious reproductions, not edited compilations or reissues with different transcription. Hold episodes 10 and 14 separately until their Mastermind clips are mapped against the full sessions; do not count them provisionally.
+- The remainder still needs source, speaker, timing, and ad review. Reserve distinct long interviews if duplicates or compilations bring the count below 80. Use the original audio to verify wording and speaker before adding any quote.
+
+### Guest interview review | December 5, 2026 (early morning Central)
+
+- Initial audio batch finished: **68 of 71 candidates transcribed** (32 Finding Freedom, 36 guest; 934,293 raw machine words). Three listed enclosures did not yield usable audio. Raw acquisition is complete; the 80-source and 500,000-word checks are still open.
+- Added eight guest interviews as S070–S077 after checking episode identity and media duration, sampling opening/middle/closing text, and cutting identified ad reads and host-only intros/outros. The local build now has **22 reviewed additions, with 294,414 words after the trims documented so far**. This includes both speakers and is not the final cleaned total. No new words are approved for verbatim quotation. All original eight quote checks still pass.
+- How this changes the advisor: S070 and S072 separate hindsight from responsibility for repair; S071 and S073 separate positive commitments and quality standards from attempts to avoid a mistake or earn acceptance; S076 treats the founder's forecast and their evidence as separate things; S077 asks what a practice actually accomplishes rather than rewarding compliance with it. Useful launch prompt: name the predicted outcome, identify what evidence actually supports it, then choose a reversible way to learn more. Neither fear nor optimism is evidence.
+- The overlap screen now covers all 68 candidates and the 16 original interview texts. Hold the two Mastermind compilations out of the distinct count until clips are crosswalked. The batch has enough candidates on paper, but only a narrow margin if interviews are reissues or insufficient to count; do not round up or substitute description pages.
+
+### Finding Freedom review complete | December 5, 2026
+
+- Added 18 more individual Finding Freedom conversations (S078–S095), with publisher ID, duration, and sampled coverage checked. Removed identifiable teaser reels, midrolls, and host-only promos. The tally is now **40 reviewed additions and 521,090 words after known trims**, including interviewer and participant speech. Use for paraphrase only. The 500,000 usable-word and 80 distinct source gates are still open; this is not a claim about Crone-only words.
+- The 32 publisher transcripts now consist of 29 accepted for paraphrase and three held for clip matching (episodes 10, 14, and 21, which contain multiple Mastermind clips). The 25 remaining guest candidates still need review. Intake estimates imply up to 81 long-form sources before additional deduplication and quality exclusions, counting the 16 original interviews. The old description pages are not counted again.
+- S080, S087, and S089 give useful ways to ground the seat in real business decisions: define the immediate cash constraint separately from the belief that it is all yours to solve; treat commercial results as data rather than a measure of worth; check whether a deadline is operationally real or inherited from an imagined timetable.
+- Reserve candidates not in the existing batches: [Commune with Jeff Krasno](https://www.onecommune.com/blog/the-mind-architect-with-peter-crone) (host transcript), [Mark Groves #194](https://markgroves.com/episode/free-your-mind-liberate-your-soul-with-peter-crone/), [Mark Groves #374](https://markgroves.com/episode/from-victim-to-creator-of-your-life-with-mind-architect-peter-crone/) (check whether it is a reissue of #194), [Melissa Ambrosini #371](https://melissaambrosini.com/podcast/break-free-from-limiting-beliefs-unleash-your-potential-peter-crone/), and [The 2 LADS #17](https://podcasts.apple.com/ca/podcast/episode-17-peter-crone-the-mind-architect/id1575736783?i=1000548217110). These are reserve leads, not counted.
+- Initial audio acquisition is finished. The background worker was retired after verifying it had completed and was repeating the same three failed downloads; all receipts and audio remain in place. No new credentials, paid material, or access bypasses were used.
+
+## Deep research handoff | December 5, 2026
+
+- **81 distinct long-form sources:** 16 original interview transcripts, 29 individual Finding Freedom conversations, and 36 independent guest episode records. The three compilation episodes, three failed audio pulls, seven teaching/program pages, and all 32 episode descriptions are outside the 81. Episodes with a description and transcript are counted once.
+- **775,276 words toward the 500,000-word requirement:** later reviewed transcript passes only, after removing known sponsor segments, teasers, and host intros/outros. This includes both speakers, not only Crone. It omits original transcript text and the six pilot records that only had boundary trims. The full 65 new records contain 860,879 words after the trims logged so far.
+- The review compared publisher IDs, media durations, opening/middle/closing samples, and shared sequences across both the original and new transcripts to identify potential reissues. The screen supported the review but did not take the place of it. Sponsor edits were based on identified boundaries, not a claim that the transcripts were fully proofread.
+- The existing advisor and its source manifest are refreshed in place. The advisor now differentiates a real capacity issue from the belief that every decision requires founder approval; it treats an uncertain launch as a question of evidence and downside, not a reason to believe harder. No new direct quotes were added. The quote checker still reports 8 verified, 0 wrong IDs, 0 missing. Raw audio and transcript files stay outside Git.
+
+### Live acceptance check
+
+The refreshed seat loaded in a fresh, direct Claude Code single-seat consult using three synthetic decisions. It protected the 25% pricing margin, recognized the delegation plan had no slack, and rejected a full launch that would breach the cash floor. The first run also added a review to an already full workload; the seat now requires review time to fit inside existing capacity, or the plan to remove work before promising it. A fresh retest kept the price above the floor, paid for the delegation review by replacing existing approval work, and set a capped two-week pilot with a concrete commitment as evidence. Both runs tested the registered seat directly, not interactive slash-command routing. The local app also loaded the roster and updated guidance without changing the default board.
 
 ## Official long-form and live sessions (priority)
 

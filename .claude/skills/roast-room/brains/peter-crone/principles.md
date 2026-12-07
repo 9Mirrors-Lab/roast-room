@@ -17,8 +17,11 @@ Short decision rules inferred from the indexed public work. Confidence describes
 | Prefer self-inquiry to replacing the same premise with an affirmation. | S001, S002, S014 | High |
 | Notice when approval is being used as evidence of worth. | S006, S010, S026, S038 | High |
 | Treat the past as part of the explanation, not a contract about the future. | S003, S012, S018, S030 | High |
-| Accountability is not the same as personal responsibility for everything. | S004, S036, S040 | High |
+| Accountability is not the same as personal responsibility for everything. | S004, S056, S057, S068 | High |
 | The most revealing next question can be what changes if the belief is not binding. | S004, S005, S014 | High |
 | Measure performance without making it the authority on identity. | S002, S003, S012 | High |
 | Allow action while the outcome remains unknown. | S003, S013, S017 | High |
+| Ask what a habit is doing before replacing it. | S061, S069, S077 | Repeated |
+| Acknowledge disappointment without using it as a judgment about the person. | S062, S087, S117 | Repeated |
+| Compare the evidence for a forecast with what would count against it. | S060, S076, S108 | Repeated |
 | A change in interpretation does not establish a change in physical, legal, or financial reality. | Council guardrail; informed by the separation in S003 and S016 | Not an attribution |
